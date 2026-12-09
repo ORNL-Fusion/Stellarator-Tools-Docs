@@ -1,5 +1,11 @@
 var NAVTREEINDEX12 =
 {
+"namespacevmec__equilibrium.html#aea915707bad2fe421dc8a77c2d537932":[42,0,88,88],
+"namespacevmec__equilibrium.html#aeab774cc5fb4313d377d9f75cf1268db":[42,0,88,31],
+"namespacevmec__equilibrium.html#aeced22814edb5c90369367fe8ab1fcb0":[42,0,88,80],
+"namespacevmec__equilibrium.html#aed15211e86e828d27bd6fe2fb2b74ae2":[42,0,88,74],
+"namespacevmec__equilibrium.html#aed97e7590d9e09a6723baa6993a794d1":[42,0,88,158],
+"namespacevmec__equilibrium.html#aefb1dc6ad97f59a8d75d60f2737f688c":[42,0,88,63],
 "namespacevmec__equilibrium.html#af0a3f5865980531986dd169bfd423bd0":[42,0,88,112],
 "namespacevmec__equilibrium.html#af19abc6f123b38c9c8ed0897d8194e61":[42,0,88,33],
 "namespacevmec__equilibrium.html#af2834de9b8119aa4a0e70250df21e96a":[42,0,88,89],
@@ -243,11 +249,5 @@ var NAVTREEINDEX12 =
 "structbivariate_1_1bivariate__class.html#a9806bfea9162e668b595d3a7356131ee":[43,0,1,0,4],
 "structbivariate_1_1bivariate__class.html#a9ceda3378b840a41129dc885566fb248":[42,0,1,0,2],
 "structbivariate_1_1bivariate__class.html#a9ceda3378b840a41129dc885566fb248":[43,0,1,0,2],
-"structbivariate_1_1bivariate__class.html#abb665a2441c996f11d7e95f6759c4f7b":[42,0,1,0,5],
-"structbivariate_1_1bivariate__class.html#abb665a2441c996f11d7e95f6759c4f7b":[43,0,1,0,5],
-"structbivariate_1_1bivariate__class.html#ac69f99a812172c2cede1f1b6e22fc933":[42,0,1,0,1],
-"structbivariate_1_1bivariate__class.html#ac69f99a812172c2cede1f1b6e22fc933":[43,0,1,0,1],
-"structbivariate_1_1bivariate__class.html#acebd48608294c44104686781e53a8697":[42,0,1,0,13],
-"structbivariate_1_1bivariate__class.html#acebd48608294c44104686781e53a8697":[43,0,1,0,13],
-"structbivariate_1_1bivariate__class.html#adcf8f8b1dd6131091a5d2ddf1c9a2cdd":[42,0,1,0,0]
+"structbivariate_1_1bivariate__class.html#abb665a2441c996f11d7e95f6759c4f7b":[42,0,1,0,5]
 };

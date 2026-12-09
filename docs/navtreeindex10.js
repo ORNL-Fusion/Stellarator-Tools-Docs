@@ -1,5 +1,11 @@
 var NAVTREEINDEX10 =
 {
+"namespacesxrem__ratio.html":[42,0,74],
+"namespacesxrem__ratio.html#a3334120e426e0f3524887db26808b269":[42,0,74,5],
+"namespacesxrem__ratio.html#a6a7803b872fb585e2d54e6308e481938":[42,0,74,1],
+"namespacesxrem__ratio.html#a8bd12c0a8d0c7f290f978e4059f7dd28":[42,0,74,4],
+"namespacesxrem__ratio.html#abdecaf456c565af7a11370e466dc90ae":[42,0,74,3],
+"namespacesxrem__ratio.html#ac58b81566f9518d74dea9bedf069cacf":[42,0,74,6],
 "namespacesxrem__ratio.html#ade9268caf165fd7b6d80bdc3c1862277":[42,0,74,2],
 "namespacesxrem__ratio__dot.html":[42,0,75],
 "namespacesxrem__ratio__dot.html#ad759c01e4c13062892dd26b649ce2b64":[42,0,75,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX10 =
 "namespacev3fit__params.html#a34a6dd1a05a79379169024dd7b51f725":[42,0,82,26],
 "namespacev3fit__params.html#a3c277740e1c647f20b17e48cadf658b9":[42,0,82,37],
 "namespacev3fit__params.html#a3c6f2dc5172e11db226abbd729927c9d":[42,0,82,21],
-"namespacev3fit__params.html#a40a14269e648de4cb9b2cbe4e1a3542e":[42,0,82,29],
-"namespacev3fit__params.html#a4837c38992a305cabe9f3859d7b55f1f":[42,0,82,38],
-"namespacev3fit__params.html#a49667f7fd107c9a891fef71f80b19865":[42,0,82,10],
-"namespacev3fit__params.html#a4f0815c66516006aa28a94e06b322d05":[42,0,82,27],
-"namespacev3fit__params.html#a58a43e136623f6eb084ad9672124eeda":[42,0,82,28],
-"namespacev3fit__params.html#a5a3abbc0abdc4fda6169163295adc8a9":[42,0,82,16],
-"namespacev3fit__params.html#a62cc5a23c447ad1c70a0e5a22e3f75d0":[42,0,82,9]
+"namespacev3fit__params.html#a40a14269e648de4cb9b2cbe4e1a3542e":[42,0,82,29]
 };

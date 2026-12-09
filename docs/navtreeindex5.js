@@ -245,9 +245,9 @@ var NAVTREEINDEX5 =
 "namespacefouri__mod.html#aa455c466c98fb62310c0adb5460a0470":[42,0,22,0],
 "namespacefouri__mod.html#af3a50c6e3484a2cd45ca20578a0ba6db":[42,0,22,2],
 "namespacefourier.html":[42,0,23],
-"namespacefourier.html#a077b192acbab552a945f1382c85ca9fc":[42,0,23,7],
-"namespacefourier.html#a1624922e688e9d0d4dc3817e96dd75ae":[42,0,23,8],
-"namespacefourier.html#a27f5162fff4e2bd12c4a1130eb4aac3e":[42,0,23,6],
-"namespacefourier.html#a2dcc2c6b7198cc965d4873adc6611102":[42,0,23,35],
-"namespacefourier.html#a316da76b114c9060804aff5499b981a5":[42,0,23,20]
+"namespacefourier.html#a077b192acbab552a945f1382c85ca9fc":[42,0,23,13],
+"namespacefourier.html#a29f4d230a489d84f2b72f61e4de9a4c7":[42,0,23,12],
+"namespacefourier.html#a2dcc2c6b7198cc965d4873adc6611102":[42,0,23,41],
+"namespacefourier.html#a316da76b114c9060804aff5499b981a5":[42,0,23,26],
+"namespacefourier.html#a35531eaf8acef68309d9ac9470dda0bc":[42,0,23,37]
 };

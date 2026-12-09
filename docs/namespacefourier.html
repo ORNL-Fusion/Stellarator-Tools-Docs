@@ -107,24 +107,36 @@ Functions/Subroutines</h2></td></tr>
 <tr class="memdesc:ae8eaa592cc2946be1c464738f6d41b59"><td class="mdescLeft">&#160;</td><td class="mdescRight">Construct a <a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a> object.  <br /></td></tr>
 <tr class="memitem:a35c0f441cadb0006a1d10031283535a8" id="r_a35c0f441cadb0006a1d10031283535a8"><td class="memItemLeft" align="right" valign="top">subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a35c0f441cadb0006a1d10031283535a8">fourier_destruct</a> (this)</td></tr>
 <tr class="memdesc:a35c0f441cadb0006a1d10031283535a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Deconstruct a <a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a> object.  <br /></td></tr>
+<tr class="memitem:a92864278c544ff62865f5e7c07a4019a" id="r_a92864278c544ff62865f5e7c07a4019a"><td class="memItemLeft" align="right" valign="top">pure integer function&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a92864278c544ff62865f5e7c07a4019a">fourier_get_mpol</a> (this)</td></tr>
+<tr class="memdesc:a92864278c544ff62865f5e7c07a4019a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of poloidal modes.  <br /></td></tr>
+<tr class="memitem:a6e8a2f7b2a09faf73c20b7f02468dc53" id="r_a6e8a2f7b2a09faf73c20b7f02468dc53"><td class="memItemLeft" align="right" valign="top">pure integer function&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6e8a2f7b2a09faf73c20b7f02468dc53">fourier_get_ntor</a> (this)</td></tr>
+<tr class="memdesc:a6e8a2f7b2a09faf73c20b7f02468dc53"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of toroidal modes.  <br /></td></tr>
+<tr class="memitem:af50e9f9bd466514df29dcc4d24f8eabc" id="r_af50e9f9bd466514df29dcc4d24f8eabc"><td class="memItemLeft" align="right" valign="top">pure integer function&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af50e9f9bd466514df29dcc4d24f8eabc">fourier_get_ntheta</a> (this)</td></tr>
+<tr class="memdesc:af50e9f9bd466514df29dcc4d24f8eabc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of theta grid points.  <br /></td></tr>
+<tr class="memitem:aba22481a4c738f1cb9f714d2eddb0c8f" id="r_aba22481a4c738f1cb9f714d2eddb0c8f"><td class="memItemLeft" align="right" valign="top">pure integer function&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aba22481a4c738f1cb9f714d2eddb0c8f">fourier_get_nzeta</a> (this)</td></tr>
+<tr class="memdesc:aba22481a4c738f1cb9f714d2eddb0c8f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the number of zeta grid points.  <br /></td></tr>
+<tr class="memitem:a9303b58642e0996cd1dfb2027d355413" id="r_a9303b58642e0996cd1dfb2027d355413"><td class="memItemLeft" align="right" valign="top">pure integer function&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9303b58642e0996cd1dfb2027d355413">fourier_get_mpol_size</a> (this)</td></tr>
+<tr class="memdesc:a9303b58642e0996cd1dfb2027d355413"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of poloidal modes.  <br /></td></tr>
+<tr class="memitem:ab41decbe742b63dbb111a341f89f44da" id="r_ab41decbe742b63dbb111a341f89f44da"><td class="memItemLeft" align="right" valign="top">pure integer function&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab41decbe742b63dbb111a341f89f44da">fourier_get_ntor_size</a> (this)</td></tr>
+<tr class="memdesc:ab41decbe742b63dbb111a341f89f44da"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the size of toroidal modes.  <br /></td></tr>
 <tr class="memitem:a5ac68c96514704e40ab8b27470b4cf21" id="r_a5ac68c96514704e40ab8b27470b4cf21"><td class="memItemLeft" align="right" valign="top">subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5ac68c96514704e40ab8b27470b4cf21">fourier_tomnsp_3d</a> (this, xuv, xmn, <a class="el" href="classparity.html">parity</a>)</td></tr>
 <tr class="memdesc:a5ac68c96514704e40ab8b27470b4cf21"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a quantity from real to fourier space in parallel.  <br /></td></tr>
 <tr class="memitem:a500f54a6328d5c7e34a891871425e8db" id="r_a500f54a6328d5c7e34a891871425e8db"><td class="memItemLeft" align="right" valign="top">subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a500f54a6328d5c7e34a891871425e8db">fourier_tomnsp_3d_pest</a> (this, xuv, xmn, lmns, lmnc,</td></tr>
 <tr class="memdesc:a500f54a6328d5c7e34a891871425e8db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a quantity from real to fourier space in pest coordinates.  <br /></td></tr>
-<tr class="memitem:a1624922e688e9d0d4dc3817e96dd75ae" id="r_a1624922e688e9d0d4dc3817e96dd75ae"><td class="memItemLeft" align="right" valign="top">pure subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1624922e688e9d0d4dc3817e96dd75ae">fourier_tomnsp_2d</a> (this, xuv, xmn, <a class="el" href="classparity.html">parity</a>)</td></tr>
-<tr class="memdesc:a1624922e688e9d0d4dc3817e96dd75ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fourier transform a 2D quantity to fourier space.  <br /></td></tr>
-<tr class="memitem:af669d2453ff1041cfbcccae55bad9f7b" id="r_af669d2453ff1041cfbcccae55bad9f7b"><td class="memItemLeft" align="right" valign="top">pure subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af669d2453ff1041cfbcccae55bad9f7b">fourier_tomnsp_2d_pest</a> (this, xuv, xmn, lambda, dup</td></tr>
-<tr class="memdesc:af669d2453ff1041cfbcccae55bad9f7b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fourier transform a 2D quantity to fourier space.  <br /></td></tr>
-<tr class="memitem:acac8a2289d22906b1e06baed62d550af" id="r_acac8a2289d22906b1e06baed62d550af"><td class="memItemLeft" align="right" valign="top">pure subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acac8a2289d22906b1e06baed62d550af">fourier_tomnsp_2d_u</a> (this, xuv)</td></tr>
-<tr class="memdesc:acac8a2289d22906b1e06baed62d550af"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sum over the poloidal part.  <br /></td></tr>
+<tr class="memitem:a690670d82f871dd69918e0b9251f0ec6" id="r_a690670d82f871dd69918e0b9251f0ec6"><td class="memItemLeft" align="right" valign="top">subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a690670d82f871dd69918e0b9251f0ec6">fourier_tomnsp_2d</a> (this, xuv, xmn, <a class="el" href="classparity.html">parity</a>)</td></tr>
+<tr class="memdesc:a690670d82f871dd69918e0b9251f0ec6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fourier transform a 2D quantity to fourier space.  <br /></td></tr>
+<tr class="memitem:a367b56c9ef2944aa69cc6b2a2cbc35c3" id="r_a367b56c9ef2944aa69cc6b2a2cbc35c3"><td class="memItemLeft" align="right" valign="top">subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a367b56c9ef2944aa69cc6b2a2cbc35c3">fourier_tomnsp_2d_pest</a> (this, xuv, xmn, lambda, dupdu, p</td></tr>
+<tr class="memdesc:a367b56c9ef2944aa69cc6b2a2cbc35c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fourier transform a 2D quantity to fourier space.  <br /></td></tr>
+<tr class="memitem:a4ded1e3e5c68fc8218b3c299be8dde42" id="r_a4ded1e3e5c68fc8218b3c299be8dde42"><td class="memItemLeft" align="right" valign="top">subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4ded1e3e5c68fc8218b3c299be8dde42">fourier_tomnsp_2d_u</a> (this, xuv)</td></tr>
+<tr class="memdesc:a4ded1e3e5c68fc8218b3c299be8dde42"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sum over the poloidal part.  <br /></td></tr>
 <tr class="memitem:a9cb9afaad547575a84000f0b4d2e8e9c" id="r_a9cb9afaad547575a84000f0b4d2e8e9c"><td class="memItemLeft" align="right" valign="top">pure subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9cb9afaad547575a84000f0b4d2e8e9c">fourier_tomnsp_2d_u_pest</a> (this, xuv, lambda, dupdu,</td></tr>
 <tr class="memdesc:a9cb9afaad547575a84000f0b4d2e8e9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sum over the poloidal part.  <br /></td></tr>
-<tr class="memitem:a9cab14517df7e98ba1340143b44acb6f" id="r_a9cab14517df7e98ba1340143b44acb6f"><td class="memItemLeft" align="right" valign="top">pure subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9cab14517df7e98ba1340143b44acb6f">fourier_tomnsp_2d_v</a> (this, xmn, <a class="el" href="classparity.html">parity</a>)</td></tr>
-<tr class="memdesc:a9cab14517df7e98ba1340143b44acb6f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sum over toroidal angle.  <br /></td></tr>
+<tr class="memitem:ae4e174a2879a0f86f5f7b389a2efa9fa" id="r_ae4e174a2879a0f86f5f7b389a2efa9fa"><td class="memItemLeft" align="right" valign="top">subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae4e174a2879a0f86f5f7b389a2efa9fa">fourier_tomnsp_2d_v</a> (this, xmn, <a class="el" href="classparity.html">parity</a>)</td></tr>
+<tr class="memdesc:ae4e174a2879a0f86f5f7b389a2efa9fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sum over toroidal angle.  <br /></td></tr>
 <tr class="memitem:a077b192acbab552a945f1382c85ca9fc" id="r_a077b192acbab552a945f1382c85ca9fc"><td class="memItemLeft" align="right" valign="top">subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a077b192acbab552a945f1382c85ca9fc">fourier_toijsp_3d</a> (this, xmn, xuv, dflag, <a class="el" href="classparity.html">parity</a>)</td></tr>
 <tr class="memdesc:a077b192acbab552a945f1382c85ca9fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Convert a quantity from fourier to real space in parallel.  <br /></td></tr>
-<tr class="memitem:a27f5162fff4e2bd12c4a1130eb4aac3e" id="r_a27f5162fff4e2bd12c4a1130eb4aac3e"><td class="memItemLeft" align="right" valign="top">pure subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a27f5162fff4e2bd12c4a1130eb4aac3e">fourier_toijsp_2d</a> (this, xmn, xuv, dflag, <a class="el" href="classparity.html">parity</a>)</td></tr>
-<tr class="memdesc:a27f5162fff4e2bd12c4a1130eb4aac3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fourier transform a 2D quantity to real space.  <br /></td></tr>
+<tr class="memitem:a29f4d230a489d84f2b72f61e4de9a4c7" id="r_a29f4d230a489d84f2b72f61e4de9a4c7"><td class="memItemLeft" align="right" valign="top">subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a29f4d230a489d84f2b72f61e4de9a4c7">fourier_toijsp_2d</a> (this, xmn, xuv, dflag, <a class="el" href="classparity.html">parity</a>)</td></tr>
+<tr class="memdesc:a29f4d230a489d84f2b72f61e4de9a4c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fourier transform a 2D quantity to real space.  <br /></td></tr>
 <tr class="memitem:af88798b860cb38f460b0e167de3de12b" id="r_af88798b860cb38f460b0e167de3de12b"><td class="memItemLeft" align="right" valign="top">subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af88798b860cb38f460b0e167de3de12b">fourier_get_origin</a> (this, xuv, mode, asym)</td></tr>
 <tr class="memdesc:af88798b860cb38f460b0e167de3de12b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the origin value of a half-mesh quantity.  <br /></td></tr>
 <tr class="memitem:aed046e4607a3671eb9be0c2ef2a375eb" id="r_aed046e4607a3671eb9be0c2ef2a375eb"><td class="memItemLeft" align="right" valign="top">subroutine&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aed046e4607a3671eb9be0c2ef2a375eb">fourier_round_trig</a> (cosi, sini)</td></tr>
@@ -327,6 +339,162 @@ integer, parameter&#160;</td><td class="memItemRight" valign="bottom"><b>n1</b> 
 
 </div>
 </div>
+<a id="a92864278c544ff62865f5e7c07a4019a" name="a92864278c544ff62865f5e7c07a4019a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92864278c544ff62865f5e7c07a4019a">&#9670;&#160;</a></span>fourier_get_mpol()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">pure integer function fourier::fourier_get_mpol </td>
+          <td>(</td>
+          <td class="paramtype">class (<a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a>), intent(in)</td>          <td class="paramname"><span class="paramname"><em>this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get the number of poloidal modes. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">this</td><td>A <a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a> instance. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The number of poloidal modes. </dd></dl>
+
+</div>
+</div>
+<a id="a9303b58642e0996cd1dfb2027d355413" name="a9303b58642e0996cd1dfb2027d355413"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9303b58642e0996cd1dfb2027d355413">&#9670;&#160;</a></span>fourier_get_mpol_size()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">pure integer function fourier::fourier_get_mpol_size </td>
+          <td>(</td>
+          <td class="paramtype">class (<a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a>), intent(in)</td>          <td class="paramname"><span class="paramname"><em>this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get the size of poloidal modes. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">this</td><td>A <a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a> instance. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The size of poloidal modes. </dd></dl>
+
+</div>
+</div>
+<a id="af50e9f9bd466514df29dcc4d24f8eabc" name="af50e9f9bd466514df29dcc4d24f8eabc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af50e9f9bd466514df29dcc4d24f8eabc">&#9670;&#160;</a></span>fourier_get_ntheta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">pure integer function fourier::fourier_get_ntheta </td>
+          <td>(</td>
+          <td class="paramtype">class (<a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a>), intent(in)</td>          <td class="paramname"><span class="paramname"><em>this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get the number of theta grid points. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">this</td><td>A <a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a> instance. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The number of theta grid points. </dd></dl>
+
+</div>
+</div>
+<a id="a6e8a2f7b2a09faf73c20b7f02468dc53" name="a6e8a2f7b2a09faf73c20b7f02468dc53"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e8a2f7b2a09faf73c20b7f02468dc53">&#9670;&#160;</a></span>fourier_get_ntor()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">pure integer function fourier::fourier_get_ntor </td>
+          <td>(</td>
+          <td class="paramtype">class (<a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a>), intent(in)</td>          <td class="paramname"><span class="paramname"><em>this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get the number of toroidal modes. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">this</td><td>A <a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a> instance. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The number of toroidal modes. </dd></dl>
+
+</div>
+</div>
+<a id="ab41decbe742b63dbb111a341f89f44da" name="ab41decbe742b63dbb111a341f89f44da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab41decbe742b63dbb111a341f89f44da">&#9670;&#160;</a></span>fourier_get_ntor_size()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">pure integer function fourier::fourier_get_ntor_size </td>
+          <td>(</td>
+          <td class="paramtype">class (<a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a>), intent(in)</td>          <td class="paramname"><span class="paramname"><em>this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get the size of toroidal modes. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">this</td><td>A <a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a> instance. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The number of toroidal modes. </dd></dl>
+
+</div>
+</div>
+<a id="aba22481a4c738f1cb9f714d2eddb0c8f" name="aba22481a4c738f1cb9f714d2eddb0c8f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba22481a4c738f1cb9f714d2eddb0c8f">&#9670;&#160;</a></span>fourier_get_nzeta()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">pure integer function fourier::fourier_get_nzeta </td>
+          <td>(</td>
+          <td class="paramtype">class (<a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a>), intent(in)</td>          <td class="paramname"><span class="paramname"><em>this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Get the number of zeta grid points. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramdir">[in]</td><td class="paramname">this</td><td>A <a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a> instance. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>The number of zeta grid points. </dd></dl>
+
+</div>
+</div>
 <a id="af88798b860cb38f460b0e167de3de12b" name="af88798b860cb38f460b0e167de3de12b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af88798b860cb38f460b0e167de3de12b">&#9670;&#160;</a></span>fourier_get_origin()</h2>
 
@@ -400,14 +568,14 @@ integer, parameter&#160;</td><td class="memItemRight" valign="bottom"><b>n1</b> 
 
 </div>
 </div>
-<a id="a27f5162fff4e2bd12c4a1130eb4aac3e" name="a27f5162fff4e2bd12c4a1130eb4aac3e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a27f5162fff4e2bd12c4a1130eb4aac3e">&#9670;&#160;</a></span>fourier_toijsp_2d()</h2>
+<a id="a29f4d230a489d84f2b72f61e4de9a4c7" name="a29f4d230a489d84f2b72f61e4de9a4c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29f4d230a489d84f2b72f61e4de9a4c7">&#9670;&#160;</a></span>fourier_toijsp_2d()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">pure subroutine fourier::fourier_toijsp_2d </td>
+          <td class="memname">subroutine fourier::fourier_toijsp_2d </td>
           <td>(</td>
           <td class="paramtype">class (<a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a>), intent(inout)</td>          <td class="paramname"><span class="paramname"><em>this</em></span>, </td>
         </tr>
@@ -498,14 +666,14 @@ integer, parameter&#160;</td><td class="memItemRight" valign="bottom"><b>n1</b> 
 
 </div>
 </div>
-<a id="a1624922e688e9d0d4dc3817e96dd75ae" name="a1624922e688e9d0d4dc3817e96dd75ae"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1624922e688e9d0d4dc3817e96dd75ae">&#9670;&#160;</a></span>fourier_tomnsp_2d()</h2>
+<a id="a690670d82f871dd69918e0b9251f0ec6" name="a690670d82f871dd69918e0b9251f0ec6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a690670d82f871dd69918e0b9251f0ec6">&#9670;&#160;</a></span>fourier_tomnsp_2d()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">pure subroutine fourier::fourier_tomnsp_2d </td>
+          <td class="memname">subroutine fourier::fourier_tomnsp_2d </td>
           <td>(</td>
           <td class="paramtype">class (<a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a>), intent(inout)</td>          <td class="paramname"><span class="paramname"><em>this</em></span>, </td>
         </tr>
@@ -541,14 +709,14 @@ integer, parameter&#160;</td><td class="memItemRight" valign="bottom"><b>n1</b> 
 
 </div>
 </div>
-<a id="af669d2453ff1041cfbcccae55bad9f7b" name="af669d2453ff1041cfbcccae55bad9f7b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af669d2453ff1041cfbcccae55bad9f7b">&#9670;&#160;</a></span>fourier_tomnsp_2d_pest()</h2>
+<a id="a367b56c9ef2944aa69cc6b2a2cbc35c3" name="a367b56c9ef2944aa69cc6b2a2cbc35c3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a367b56c9ef2944aa69cc6b2a2cbc35c3">&#9670;&#160;</a></span>fourier_tomnsp_2d_pest()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">pure subroutine fourier::fourier_tomnsp_2d_pest </td>
+          <td class="memname">subroutine fourier::fourier_tomnsp_2d_pest </td>
           <td>(</td>
           <td class="paramtype">class (<a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a>), intent(inout)</td>          <td class="paramname"><span class="paramname"><em>this</em></span>, </td>
         </tr>
@@ -570,7 +738,12 @@ integer, parameter&#160;</td><td class="memItemRight" valign="bottom"><b>n1</b> 
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>dup</em></span>&#160;)</td>
+          <td class="paramtype">real (dp), dimension(:,:), intent(in)</td>          <td class="paramname"><span class="paramname"><em>dupdu</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>p</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -592,14 +765,14 @@ integer, parameter&#160;</td><td class="memItemRight" valign="bottom"><b>n1</b> 
 
 </div>
 </div>
-<a id="acac8a2289d22906b1e06baed62d550af" name="acac8a2289d22906b1e06baed62d550af"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acac8a2289d22906b1e06baed62d550af">&#9670;&#160;</a></span>fourier_tomnsp_2d_u()</h2>
+<a id="a4ded1e3e5c68fc8218b3c299be8dde42" name="a4ded1e3e5c68fc8218b3c299be8dde42"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ded1e3e5c68fc8218b3c299be8dde42">&#9670;&#160;</a></span>fourier_tomnsp_2d_u()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">pure subroutine fourier::fourier_tomnsp_2d_u </td>
+          <td class="memname">subroutine fourier::fourier_tomnsp_2d_u </td>
           <td>(</td>
           <td class="paramtype">class (<a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a>), intent(inout)</td>          <td class="paramname"><span class="paramname"><em>this</em></span>, </td>
         </tr>
@@ -616,7 +789,7 @@ integer, parameter&#160;</td><td class="memItemRight" valign="bottom"><b>n1</b> 
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in,out]</td><td class="paramname">this</td><td>A <a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a> instance. </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">xuv</td><td>Fourier space quantity. </td></tr>
+    <tr><td class="paramdir">[in]</td><td class="paramname">xuv</td><td>Real space quantity. </td></tr>
   </table>
   </dd>
 </dl>
@@ -667,14 +840,14 @@ integer, parameter&#160;</td><td class="memItemRight" valign="bottom"><b>n1</b> 
 
 </div>
 </div>
-<a id="a9cab14517df7e98ba1340143b44acb6f" name="a9cab14517df7e98ba1340143b44acb6f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9cab14517df7e98ba1340143b44acb6f">&#9670;&#160;</a></span>fourier_tomnsp_2d_v()</h2>
+<a id="ae4e174a2879a0f86f5f7b389a2efa9fa" name="ae4e174a2879a0f86f5f7b389a2efa9fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4e174a2879a0f86f5f7b389a2efa9fa">&#9670;&#160;</a></span>fourier_tomnsp_2d_v()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">pure subroutine fourier::fourier_tomnsp_2d_v </td>
+          <td class="memname">subroutine fourier::fourier_tomnsp_2d_v </td>
           <td>(</td>
           <td class="paramtype">class (<a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a>), intent(inout)</td>          <td class="paramname"><span class="paramname"><em>this</em></span>, </td>
         </tr>
@@ -735,7 +908,7 @@ integer, parameter&#160;</td><td class="memItemRight" valign="bottom"><b>n1</b> 
 </div><div class="memdoc">
 
 <p>Convert a quantity from real to fourier space in parallel. </p>
-<p>This subroutine moves a 3D quantity to fourier space by summing over its real represenetation for each surface. </p><dl class="section see"><dt>See also</dt><dd><a class="el" href="#a1624922e688e9d0d4dc3817e96dd75ae" title="Fourier transform a 2D quantity to fourier space.">fourier_tomnsp_2d</a></dd></dl>
+<p>This subroutine moves a 3D quantity to fourier space by summing over its real represenetation for each surface. </p><dl class="section see"><dt>See also</dt><dd><a class="el" href="#a690670d82f871dd69918e0b9251f0ec6" title="Fourier transform a 2D quantity to fourier space.">fourier_tomnsp_2d</a></dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in,out]</td><td class="paramname">this</td><td>A <a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a> instance. </td></tr>
@@ -783,7 +956,7 @@ integer, parameter&#160;</td><td class="memItemRight" valign="bottom"><b>n1</b> 
 </div><div class="memdoc">
 
 <p>Convert a quantity from real to fourier space in pest coordinates. </p>
-<p>This subroutine moves a 3D quantity to fourier space by summing over its real represenetation for each surface. </p><dl class="section see"><dt>See also</dt><dd><a class="el" href="#af669d2453ff1041cfbcccae55bad9f7b" title="Fourier transform a 2D quantity to fourier space.">fourier_tomnsp_2d_pest</a>.</dd></dl>
+<p>This subroutine moves a 3D quantity to fourier space by summing over its real represenetation for each surface. </p><dl class="section see"><dt>See also</dt><dd><a class="el" href="#a367b56c9ef2944aa69cc6b2a2cbc35c3" title="Fourier transform a 2D quantity to fourier space.">fourier_tomnsp_2d_pest</a>.</dd></dl>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramdir">[in,out]</td><td class="paramname">this</td><td>A <a class="el" href="structfourier_1_1fourier__class.html">fourier_class</a> instance. </td></tr>
