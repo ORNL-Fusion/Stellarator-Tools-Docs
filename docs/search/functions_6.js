@@ -187,6 +187,8 @@ var searchData=
   ['gradientfull_184',['gradientfull',['../namespaceutilities.html#a01bacb665908fabbf43dabb56cae2e20',1,'utilities']]],
   ['gradienthalf_185',['gradienthalf',['../interfaceutilities_1_1gradienthalf.html#a09e6db5e1b08df84f065b2c2a7ab9ecd',1,'utilities::gradienthalf::gradienthalf()'],['../namespaceutilities.html#a01ba55178440836b2eeb8dc1ea00b222',1,'utilities::gradienthalf()']]],
   ['gradienthalf_5fp_186',['gradienthalf_p',['../interfaceutilities_1_1gradienthalf.html#adebed6b465981649c360d7a4f6bac562',1,'utilities::gradienthalf::gradienthalf_p()'],['../namespaceutilities.html#a930e09a0285c4594d26ccc7489eca6c5',1,'utilities::gradienthalf_p()']]],
-  ['guassian_187',['guassian',['../namespacefunctions.html#a1d779bbabde8a586a2325f3292570d31',1,'functions']]],
-  ['guassian_5fint_188',['guassian_int',['../namespacefunctions.html#a1e74db6c7b9d805d9ebae01445c6a146',1,'functions']]]
+  ['greenf_187',['greenf',['../namespacegreens__function.html#a27e14fb84ae7502abf6cde3e6e0e69dd',1,'greens_function']]],
+  ['grid_188',['grid',['../structgreenf__kink_1_1kink__context.html#a97cff79a408b84c69dd11600a9906cfc',1,'greenf_kink::kink_context']]],
+  ['guassian_189',['guassian',['../namespacefunctions.html#a1d779bbabde8a586a2325f3292570d31',1,'functions']]],
+  ['guassian_5fint_190',['guassian_int',['../namespacefunctions.html#a1e74db6c7b9d805d9ebae01445c6a146',1,'functions']]]
 ];

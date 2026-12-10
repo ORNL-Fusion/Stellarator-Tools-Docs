@@ -98,9 +98,10 @@ var searchData=
   ['eval_5fjacobians_95',['eval_jacobians',['../structreconstruction_1_1reconstruction__class.html#a966c24fc4660ae0b9a36192d0e02c211',1,'reconstruction::reconstruction_class']]],
   ['eval_5fsem_96',['eval_sem',['../structreconstruction_1_1reconstruction__class.html#a07d5c22122f6ac17af25768f87c8a010',1,'reconstruction::reconstruction_class']]],
   ['eval_5fstep_97',['eval_step',['../structreconstruction_1_1reconstruction__class.html#a43e91819957043ab33d39c54cc269f8b',1,'reconstruction::reconstruction_class']]],
-  ['extcurz_5fconstruct_98',['extcurz_construct',['../structextcurz_1_1extcurz__class.html#a8623a808caf3bf7797d3371ef9192a9e',1,'extcurz::extcurz_class::extcurz_construct()'],['../namespaceextcurz.html#a3e11ae09f2000689c4358cda7080e6e4',1,'extcurz::extcurz_construct()']]],
-  ['extcurz_5fdestruct_99',['extcurz_destruct',['../structextcurz_1_1extcurz__class.html#a3d0c40e6bef6fae58458510bd9a7e6a0',1,'extcurz::extcurz_class::extcurz_destruct()'],['../namespaceextcurz.html#a64fa2ba707e4d8779a502a602b8218a7',1,'extcurz::extcurz_destruct(this)']]],
-  ['extcurz_5fget_5fmodeled_5fsignal_100',['extcurz_get_modeled_signal',['../namespaceextcurz.html#a9b24c42a5f7fe364a234534689209c0a',1,'extcurz']]],
-  ['extcurz_5fget_5ftype_101',['extcurz_get_type',['../namespaceextcurz.html#a4a5a26b8596d79e2a898350fd5ec3aeb',1,'extcurz']]],
-  ['extractsubmatrix_102',['extractsubmatrix',['../namespaceblocktridiagonalsolver.html#ac0c024f65929edc41dc15547f13ba5a9',1,'blocktridiagonalsolver']]]
+  ['expansion_98',['expansion',['../structgreenf__kink_1_1kink__context.html#ac041d5f75251566e46a3522500e2ec3c',1,'greenf_kink::kink_context']]],
+  ['extcurz_5fconstruct_99',['extcurz_construct',['../structextcurz_1_1extcurz__class.html#a8623a808caf3bf7797d3371ef9192a9e',1,'extcurz::extcurz_class::extcurz_construct()'],['../namespaceextcurz.html#a3e11ae09f2000689c4358cda7080e6e4',1,'extcurz::extcurz_construct()']]],
+  ['extcurz_5fdestruct_100',['extcurz_destruct',['../structextcurz_1_1extcurz__class.html#a3d0c40e6bef6fae58458510bd9a7e6a0',1,'extcurz::extcurz_class::extcurz_destruct()'],['../namespaceextcurz.html#a64fa2ba707e4d8779a502a602b8218a7',1,'extcurz::extcurz_destruct(this)']]],
+  ['extcurz_5fget_5fmodeled_5fsignal_101',['extcurz_get_modeled_signal',['../namespaceextcurz.html#a9b24c42a5f7fe364a234534689209c0a',1,'extcurz']]],
+  ['extcurz_5fget_5ftype_102',['extcurz_get_type',['../namespaceextcurz.html#a4a5a26b8596d79e2a898350fd5ec3aeb',1,'extcurz']]],
+  ['extractsubmatrix_103',['extractsubmatrix',['../namespaceblocktridiagonalsolver.html#ac0c024f65929edc41dc15547f13ba5a9',1,'blocktridiagonalsolver']]]
 ];

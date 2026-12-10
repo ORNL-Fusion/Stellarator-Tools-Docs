@@ -118,6 +118,10 @@ var namespaces_dup =
       [ "two_power_gs", "namespacefunctions.html#a55f92753ee82d0cb0e6622462022debf", null ]
     ] ],
     [ "gradient_descent", "namespacegradient__descent.html", "namespacegradient__descent" ],
+    [ "greenf_kink", "namespacegreenf__kink.html", "namespacegreenf__kink" ],
+    [ "greens_function", "namespacegreens__function.html", [
+      [ "greenf", "namespacegreens__function.html#a27e14fb84ae7502abf6cde3e6e0e69dd", null ]
+    ] ],
     [ "guassian_process", "namespaceguassian__process.html", "namespaceguassian__process" ],
     [ "init_geometry", "namespaceinit__geometry.html", [
       [ "flip_theta", "namespaceinit__geometry.html#ad3784e6f2e18eccf17b12fa778830e79", null ],

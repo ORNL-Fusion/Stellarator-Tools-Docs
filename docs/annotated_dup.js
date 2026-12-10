@@ -166,6 +166,9 @@ var annotated_dup =
       [ "gradient_descent_class", "structgradient__descent_1_1gradient__descent__class.html", "structgradient__descent_1_1gradient__descent__class" ],
       [ "gradient_descent_test_class", "structgradient__descent_1_1gradient__descent__test__class.html", "structgradient__descent_1_1gradient__descent__test__class" ]
     ] ],
+    [ "greenf_kink", "namespacegreenf__kink.html", [
+      [ "kink_context", "structgreenf__kink_1_1kink__context.html", "structgreenf__kink_1_1kink__context" ]
+    ] ],
     [ "guassian_process", "namespaceguassian__process.html", [
       [ "gaussp_class", "structguassian__process_1_1gaussp__class.html", "structguassian__process_1_1gaussp__class" ],
       [ "gaussp_class_pointer", "structguassian__process_1_1gaussp__class__pointer.html", "structguassian__process_1_1gaussp__class__pointer" ]

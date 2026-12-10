@@ -1,12 +1,15 @@
 var NAVTREEINDEX4 =
 {
-"interfacevacfield__mod_1_1write__invac.html":[43,0,82,1],
-"interfacevmec__equilibrium_1_1runvmec.html":[42,0,88,3],
-"interfacevmec__equilibrium_1_1runvmec.html":[43,0,86,3],
-"interfacevmec__utils_1_1getbcyl.html":[43,0,88,0],
-"interfacevmec__utils_1_1getjcyl.html":[43,0,88,1],
-"interfacevmec__utils_1_1mse__pitch.html":[43,0,88,2],
-"interfacewrite__array__generic_1_1write__array.html":[43,0,89,0],
+"interfacev3fit__params_1_1param__construct.html#ae6b5607c0c1393c1b7461f980b3679af":[43,0,80,6,2],
+"interfacev3fit__params_1_1param__construct.html#af33b6e1a792963a3ddb5e08e4fe2d3cd":[42,0,84,6,1],
+"interfacev3fit__params_1_1param__construct.html#af33b6e1a792963a3ddb5e08e4fe2d3cd":[43,0,80,6,1],
+"interfacevacfield__mod_1_1write__invac.html":[43,0,83,1],
+"interfacevmec__equilibrium_1_1runvmec.html":[42,0,90,3],
+"interfacevmec__equilibrium_1_1runvmec.html":[43,0,87,3],
+"interfacevmec__utils_1_1getbcyl.html":[43,0,89,0],
+"interfacevmec__utils_1_1getjcyl.html":[43,0,89,1],
+"interfacevmec__utils_1_1mse__pitch.html":[43,0,89,2],
+"interfacewrite__array__generic_1_1write__array.html":[43,0,90,0],
 "intpol_8f.html":[44,0,9,0,10],
 "intpol_dot_sec.html":[21],
 "intpol_dot_sec.html#intpol_dot_chord_spec_sec":[21,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX4 =
 "namespacebmw__commandline__parser.html#a33fabff0f7f64b7011206ac3cfb2f504":[42,0,4,1],
 "namespacebmw__commandline__parser.html#a6d8473eb19b6303db674c9feb3e7dc91":[42,0,4,4],
 "namespacebmw__commandline__parser.html#a722146ae07d9b51c77d8ed47be850431":[42,0,4,8],
-"namespacebmw__commandline__parser.html#a7325863209617c1c08513e1edb9fec0f":[42,0,4,2],
-"namespacebmw__commandline__parser.html#a90b7ea1b9f129c5146a7732a5f0b98e4":[42,0,4,11],
-"namespacebmw__commandline__parser.html#aa180c53f7f1b7fde097928a15e31a13f":[42,0,4,6],
-"namespacebmw__commandline__parser.html#ac4d1f02dfd69ad804dcb3ceecdf75efe":[42,0,4,10]
+"namespacebmw__commandline__parser.html#a7325863209617c1c08513e1edb9fec0f":[42,0,4,2]
 };

@@ -199,6 +199,7 @@ var hierarchy =
       ] ]
     ] ],
     [ "ipch_t::ipch_desc", "structipch__t_1_1ipch__desc.html", null ],
+    [ "greenf_kink::kink_context", "structgreenf__kink_1_1kink__context.html", null ],
     [ "blocktridiagonalsolver::levelelement", "structblocktridiagonalsolver_1_1levelelement.html", null ],
     [ "blocktridiagonalsolver_bst::levelelement", "structblocktridiagonalsolver__bst_1_1levelelement.html", null ],
     [ "liprec::li_gbfa", "interfaceliprec_1_1li__gbfa.html", null ],
